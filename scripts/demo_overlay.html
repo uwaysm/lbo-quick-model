@@ -1,0 +1,86 @@
+<style>
+  #demo-pointer {
+    position: fixed; top: -2px; left: -2px; z-index: 2147483645;
+    pointer-events: none; filter: drop-shadow(0 2px 2px #102d4666);
+  }
+  #demo-card {
+    position: fixed; inset: 0; z-index: 2147483646; pointer-events: none;
+    display: grid; place-items: center; text-align: center; color: #102D46;
+    background: #f6fbfb; font: 26px/1.45 'DejaVu Sans', sans-serif;
+    transition: opacity .45s;
+  }
+  #demo-sync { position:absolute; top:0; left:0; width:48px; height:48px; background:#505050; }
+  #demo-card:not(.credits) .closing, #demo-card.credits .opening,
+  #demo-card.workbook svg, #demo-card:not(.workbook) section { display:none; }
+  #demo-card.credits svg { animation: arrive .5s ease-out; }
+  @keyframes arrive { from { opacity: 0; transform: translateY(12px); } }
+  #demo-card section { margin-bottom: 82px; width: 1240px; text-align: left; }
+  #demo-card strong { font-size: 36px; letter-spacing: -1px; }
+  #demo-card small { display:block; font-size:21px; margin:8px 0 22px; }
+  #demo-card table {
+    width: 100%; font-size: 24px; border-collapse: collapse;
+    box-shadow: 0 12px 36px #102d4610;
+  }
+  #demo-card td, #demo-card th { padding: 12px 24px; }
+  #demo-card th { background: #16354a; color: white; }
+  #demo-card tr:nth-child(even) { background: #f2f6f8; }
+  #demo-card tr:nth-child(odd) { background: white; }
+  #demo-card td:nth-child(even) { text-align: right; font-variant-numeric: tabular-nums; }
+  #demo-card tr:last-child { background: #ddf3ef; color:#00786E; font-weight:bold; }
+  #demo-card nav { display: flex; font-size: 18px; justify-content: space-between; margin-top: 14px; }
+  #demo-card nav span { padding: 10px 16px; }
+  #demo-card nav span:first-child { color:#08786f; background:white; font-weight:bold; border-bottom:4px solid; }
+  table.finance.heat td { transition: box-shadow .18s; }
+  table.finance.heat td:hover { box-shadow: inset 0 0 0 3px #d48528; }
+  .stMainBlockContainer { padding-bottom: 165px !important; }
+  #demo-footer {
+    position: fixed; inset: auto 0 0 301px; height: 165px; pointer-events: none;
+    background: linear-gradient(transparent, white 32%); z-index: 9999;
+  }
+</style>
+<div id="demo-footer"></div>
+<svg id="demo-pointer" width="26" height="32" style="transform:translate(-50px,-50px)">
+  <path d="M2 2 L3 25 L9 19 L14 30 L19 28 L14 17 L23 17 Z"
+        fill="#102D46" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+</svg>
+<div id="demo-card">
+  <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"
+       text-anchor="middle" font-family="DejaVu Sans" fill="#102D46">
+    <defs>
+      <radialGradient id="paper" r="72%">
+        <stop stop-color="#ffffff" offset="0.4"/>
+        <stop stop-color="#e1f3f1" offset="1"/>
+      </radialGradient>
+      <g id="rings" fill="none" stroke="#00786E" stroke-width="2" opacity=".13">
+        <circle r="150"/><circle r="230"/><circle r="310"/><circle r="390"/>
+        <circle cx="186" cy="135" r="9" fill="#00786E"/>
+        <circle cx="162" cy="264" r="7" fill="#00786E"/>
+      </g>
+    </defs>
+    <rect width="1600" height="1000" fill="url(#paper)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#rings" transform="translate(-42 -34)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#rings" transform="translate(1642 1034) rotate(180)"/>
+    <g transform="translate(730 158)">
+      <rect width="140" height="140" rx="33" fill="#123951"/>
+      <g fill="#6ed6c5">
+        <rect x="30" y="75" width="18" height="35" rx="3"/>
+        <rect x="61" y="53" width="18" height="57" rx="3"/>
+        <rect x="92" y="30" width="18" height="80" rx="3"/>
+      </g>
+    </g>
+    <text x="800" y="378" font-size="23" letter-spacing="2.5" font-weight="bold" fill="#08786F">Buyout analysis · Search funds &amp; private equity</text>
+    <text x="800" y="512" font-size="94" font-weight="bold" letter-spacing="-4">LBO Quick Model</text>
+    <g class="opening" font-size="32">
+      <text x="800" y="606">See how the price you pay and the amount you borrow shape returns.</text>
+      <text x="800" y="768" font-weight="bold">Uways Minty</text>
+    </g>
+    <g class="closing">
+      <text x="800" y="610" font-size="48" font-weight="bold" letter-spacing="-1" fill="#08786F">github.com/uwaysm/lbo-quick-model</text>
+      <text x="800" y="768" font-size="32" font-weight="bold">Built by Uways Minty</text>
+      <text x="800" y="820" font-size="25">Sample data is fictional</text>
+    </g>
+    <rect x="755" y="695" width="90" height="5" rx="2.5" fill="#08786F"/>
+  </svg>
+  <section></section>
+  <div id="demo-sync"></div>
+</div>

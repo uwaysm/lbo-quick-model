@@ -1,0 +1,62 @@
+[
+  {
+    "id": "intro",
+    "action": "title",
+    "narration": "The seller wants a higher price. Can we afford to raise our offer?",
+    "caption": "Can we afford a higher offer?"
+  },
+  {
+    "id": "sample",
+    "action": "show_sample",
+    "narration": "Take this fictional Perth business. At seven and a half million dollars, investors could more than triple their money in five years.",
+    "caption": "A$7.5m purchase · 3.22 times the investment in 5 years"
+  },
+  {
+    "id": "funding",
+    "action": "show_funding",
+    "narration": "Where does the money come from? Investors put in two point six million dollars. Loans cover the rest, including fees and a cash reserve.",
+    "caption": "A$2.60m from investors plus A$5.25m in loans"
+  },
+  {
+    "id": "offer",
+    "action": "raise_offer",
+    "narration": "Raise the offer, and the projected annual return drops below twenty three per cent. Borrowing more brings it back up, but adds risk.",
+    "caption": "A higher offer cuts returns. More borrowing adds risk."
+  },
+  {
+    "id": "sale",
+    "action": "change_sale",
+    "narration": "What if we sell a year earlier, at a higher price relative to earnings? Investors could get back two point six six times their money.",
+    "caption": "Year 4 sale · 27.7% a year and 2.66 times the investment"
+  },
+  {
+    "id": "debt",
+    "action": "show_debt",
+    "narration": "The bars show debt falling as cash builds up. Below, we can trace each repayment and see how spare cash pays down the loan faster.",
+    "caption": "Spare cash pays down the first loan faster"
+  },
+  {
+    "id": "pricing",
+    "action": "compare_prices",
+    "narration": "How much depends on the sale price? Move one column left, and the annual return falls from nearly twenty eight to twenty three per cent.",
+    "caption": "A lower sale price cuts the annual return from 27.7% to 23.3%"
+  },
+  {
+    "id": "timing",
+    "action": "compare_years",
+    "narration": "Now compare borrowing and timing. Waiting another year brings in more money overall, but the annual return falls.",
+    "caption": "Year 5 brings more money back at a lower annual return"
+  },
+  {
+    "id": "export",
+    "action": "download_excel",
+    "narration": "One click saves the deal to Excel. A partner can check the assumptions and repayments before we make an offer.",
+    "caption": "Review the deal in a seven-sheet Excel workbook"
+  },
+  {
+    "id": "outro",
+    "action": "credits",
+    "narration": "Explore the model on GitHub and try your own offer.",
+    "caption": "Try your own offer"
+  }
+]
