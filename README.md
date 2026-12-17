@@ -1,7 +1,14 @@
 # LBO Quick Model
 
-A leveraged buyout model for an Australian SME acquisition: sources and uses, senior and mezzanine debt, cash sweep, exit returns (IRR and MOIC) and sensitivity tables, with an Excel export and a Streamlit dashboard.
+An offline leveraged buyout model for Australian SMEs with a Streamlit dashboard and Excel export.
 
-See [SPEC.md](SPEC.md) for the requirements and [AGENTS.md](AGENTS.md) for build and test commands.
+Run from the repository root with Python 3.11 or newer.
 
-MIT licence.
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[dev]"
+pytest -q
+lbo-quick --deal deals/sample_sme_deal.yaml --out exports/lbo_model.xlsx
+streamlit run app/streamlit_app.py
+```

@@ -1,0 +1,29 @@
+.stMainBlockContainer { padding: 3.75rem 3.5% 3rem; max-width: 1580px; }
+[data-testid="stSidebarUserContent"] { padding-top: 1.25rem; }
+.brand, .brand span { display: flex; align-items: center; gap: 10px; }
+.brand { color: #143750; font-size: 19px; font-weight: 700; letter-spacing: -.6px; margin-bottom: 12px; }
+.brand span { background: #123951; gap: 3px; align-items: end; padding: 8px; border-radius: 8px; }
+.brand i { background: #6ed6c5; width: 4px; height: 8px; }
+.brand i:nth-child(2) { height: 13px; }
+.brand i:last-child { height: 18px; }
+.eyebrow, [data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+  color: #08786f; font-size: 11px; letter-spacing: 1.5px; font-weight: 700;
+}
+h1.company { font-size: clamp(22px, 2.1vw, 32px); letter-spacing: -.8px; line-height: 1.25; margin: 0; padding: 6px 0 8px; }
+[data-testid="stMetricValue"] { font-size: clamp(19px, 1.85vw, 30px); font-weight: 650; letter-spacing: -.6px; }
+[data-testid="stMetricLabel"] p { color: #50657a; font-size: 13px; }
+[data-testid="stMetric"] { background: #f6f9fb; border-color: #dfe8ed; }
+.sheet { width: 100%; overflow-x: auto; }
+table.finance { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 14px; }
+.finance th, .finance td { white-space: nowrap; text-align: right; padding: 10px 13px; border: 0; border-bottom: 1px solid #e4ecf0; }
+.finance th:first-child, .finance td:first-child, .finance.dataframe tr > :nth-child(3):nth-last-child(2) { text-align: left; }
+.finance thead th, .heat th { background: #f1f5f8; font-weight: 600; color: #516a7c; font-size: 13px; }
+.finance tbody th { font-weight: 400; }
+.finance:not(.heat) tbody tr:last-child > * { background: #e4f5f0; color: #065f57; font-weight: 650; }
+.bridge th, .bridge td { padding: 9px 5px; }
+.heat th, .heat td { border: 2px solid white; }
+.heat .selected { outline: 2px solid #08786f; outline-offset: -3px; font-weight: bold; }
+@media (max-width: 760px) {
+  .stMainBlockContainer { padding: 3.5rem 1rem 2rem; }
+  [data-testid="stColumn"]:has([data-testid="stMetric"]) { min-width: 44%; flex: 1 1 44%; }
+}

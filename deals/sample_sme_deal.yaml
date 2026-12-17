@@ -1,0 +1,37 @@
+# Fictional business in Perth, Western Australia. All amounts in AUD.
+name: Swan Coastal Fire Protection Pty Ltd
+entry_ebitda: 1500000
+entry_multiple: 5.0
+fee_rate: 0.02
+refinancing: 0
+minimum_cash: 200000
+rollover_equity: 0
+
+# List in order of seniority. Use amount instead of multiple for fixed debt.
+# A vendor loan can be added as a third tranche.
+tranches:
+  - name: Senior
+    multiple: 2.5
+    cash_rate: 0.085
+    amortisation: 0.10
+    maturity: 7
+  - name: Mezzanine
+    multiple: 1.0
+    cash_rate: 0.06
+    pik_rate: 0.04
+    amortisation: 0
+    maturity: 7
+
+# Optional lists ebitda and revenue override growth from year 1.
+# Capex, change_nwc and dividends accept a constant or a list for each year.
+entry_revenue: 7500000
+revenue_growth: 0.05
+ebitda_growth: 0.05
+tax_rate: 0.30
+capex: 120000
+change_nwc: 50000
+sweep_rate: 0.75
+dividends: 0
+exit_year: 5
+exit_multiple: 5.0
+exit_cost_rate: 0
