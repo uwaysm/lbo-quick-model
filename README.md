@@ -1,8 +1,6 @@
 # LBO Quick Model
 
-<!-- INLINE VIDEO URL -->
-
-[![Preview of the LBO Quick Model dashboard](docs/media/demo-preview.gif)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/ec607f58-48a3-4cfb-b89c-79cb5e58a650
 
 [▶ Watch the full demo with narration and captions (MP4, 1 min 20 sec)](docs/media/demo.mp4)
 
